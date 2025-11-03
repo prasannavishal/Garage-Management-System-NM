@@ -90,4 +90,4 @@ Team Member	Ganeshan M	mganeshmahindra@gmail.com
 Team Member	Srithar N	srithars607@gmail.com
 
 Team ID: NM2025TMID05848
-Institution: P.S.R.R College of Engineering — AI & Data Science Department
+Institution: P.S.R.R College of Engineering — AI & DS Department
